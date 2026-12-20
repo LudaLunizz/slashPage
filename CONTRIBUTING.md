@@ -5,14 +5,17 @@ commands; the [README](README.md) says what slashPage does.
 
 ## Setup
 
-TODO(secure-tree): table of the main paths and what they are, plus what is needed to build.
+| Path | What it is |
+|---|---|
+| `skill/page/SKILL.md` | the `/page` steps |
+| `skill/page/place_figure.py` | puts one anatomy figure on the site (Python 3.8+, no packages) |
 
 ## Before you open a pull request
 
-These are what CI runs (`.github/workflows/`):
+There is no CI yet. Run this:
 
 ```sh
-TODO(secure-tree): the exact CI commands
+python3 skill/page/place_figure.py --selftest
 ```
 
 ## Conventions

@@ -2,9 +2,12 @@
 
 ## Reporting a vulnerability
 
-Please report it **privately**, not in a public issue.
+Please report it **privately**, not in an issue.
 
-Go to the **Security** tab of this repository, choose **Report a vulnerability**, and fill in the form. Only you and the maintainer can see the report.
+This repository is private for now, and GitHub's private reporting form is not available
+for private repositories on the free plan. If you have access and find a problem, tell the
+maintainer directly. Once the repository is public, use the **Security** tab → **Report a
+vulnerability**; only you and the maintainer can see that report.
 
 Please include:
 
@@ -20,11 +23,13 @@ Only the latest release (or the latest `main`, while there is no release) gets s
 
 ## What is in scope
 
-TODO(secure-tree): the parts of slashPage that touch files, the network, credentials or other programs.
+- `skill/page/place_figure.py`: reads a figure file and the site's `assets/anatomy/`, and writes one new file there. It never overwrites a file.
+- `skill/page/SKILL.md`: the steps Claude follows. They run `gh`, `git`, `python3 build.py`, a headless browser for the share picture and, only on the user's word, `wrangler deploy`. A step that makes Claude push, deploy or publish without the user's word is in scope.
 
 ## What is not a vulnerability by itself
 
-TODO(secure-tree): known limits that are how it works.
+- The figure files are trusted input: they are the site owner's own drawings, copied as they are.
+- The local preview server listens on 127.0.0.1 only.
 
 ## Disclosure
 
