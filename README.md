@@ -23,3 +23,5 @@ Link `skill/page` into a skills folder, for example a noname environment: `ln -s
 Copyright © 2026 LudaLunizz.
 
 slashPage is licensed under the GNU General Public License v3.0 only (GPL-3.0-only, see [LICENSE](LICENSE)). It comes with no warranty.
+
+Contact: hello@ludalunizz.com.
