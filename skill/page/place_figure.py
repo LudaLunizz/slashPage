@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Copyright © 2026 LudaLunizz
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Put an anatomy figure on ludalunizz.com the way the figures already there sit.
 
   place_figure.py FIGURE.html SITE_DIR [--as NAME.html] [--replace]  ->  SITE_DIR/assets/anatomy/NAME.html

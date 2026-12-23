@@ -1,3 +1,6 @@
+// Copyright © 2026 LudaLunizz
+// SPDX-License-Identifier: GPL-3.0-only
+
 // Check one page of the built site the way visitors see it, headless (no window opens): every figure frame and picture
 // at desktop (1920 px) and phone (390 px) width, compared with the frame most figures on the site have at that width,
 // plus a full-page screenshot of the page at both widths to look at. Exit 1 when a figure or picture does not load.
