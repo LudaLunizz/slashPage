@@ -5,8 +5,8 @@
 Please report it **privately**, not in an issue.
 
 This repository is private for now, and GitHub's private reporting form is not available
-for private repositories on the free plan. If you have access and find a problem, tell the
-maintainer directly. Once the repository is public, use the **Security** tab → **Report a
+for private repositories on the free plan. If you have access and find a problem, write to
+hello@ludalunizz.com, with "Security" in the subject. Once the repository is public, use the **Security** tab → **Report a
 vulnerability**; only you and the maintainer can see that report.
 
 Please include:
