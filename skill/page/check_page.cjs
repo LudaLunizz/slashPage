@@ -13,8 +13,9 @@ if (!chrome) { console.error('usage: node check_page.cjs SITE_DIR SLUG OUT_DIR C
 const root = path.resolve(site, 'out');
 const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.woff2': 'font/woff2', '.ttf': 'font/ttf', '.jpg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp', '.mp4': 'video/mp4', '.pdf': 'application/pdf' };
 const srv = http.createServer((req, res) => {
-  let f = path.join(root, decodeURIComponent(req.url.split('?')[0]));
-  if (!f.startsWith(root)) return res.writeHead(403).end();
+  let f;
+  try { f = path.join(root, decodeURIComponent(req.url.split('?')[0])); } catch { return res.writeHead(400).end(); }
+  if (f !== root && !f.startsWith(root + path.sep)) return res.writeHead(403).end();
   if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, 'index.html');
   if (!fs.existsSync(f)) return res.writeHead(404).end();
   res.writeHead(200, { 'Content-Type': types[path.extname(f)] || 'application/octet-stream' }).end(fs.readFileSync(f));
@@ -41,7 +42,7 @@ const srv = http.createServer((req, res) => {
         sideways: document.documentElement.scrollWidth > innerWidth + 1,
         items: [...document.querySelectorAll('iframe.anatomy, img.shot')].map(f => {
           const b = f.getBoundingClientRect(), img = f.tagName === 'IMG';
-          return { file: f.getAttribute('src').split('/').pop(), kind: img ? 'picture' : 'figure', w: Math.round(b.width), h: Math.round(b.height),
+          return { file: (f.getAttribute('src') || '(no src)').split('/').pop(), kind: img ? 'picture' : 'figure', w: Math.round(b.width), h: Math.round(b.height),
                    loaded: img ? f.complete && f.naturalWidth > 0 : !!f.contentDocument?.querySelector('.iso-page'), natural: img ? f.naturalWidth : 0 };
         }),
       }));

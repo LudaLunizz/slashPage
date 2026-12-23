@@ -18,7 +18,7 @@ It works on a branch and stops there. Pushing and deploying happen only when you
 ## What's new in v0.1.0
 
 - More than a repo page with figures: pages for documents and for families of repos, new parts, redrawn figures (`--replace`) and pictures.
-- Figures get the house shape, not only the width: the drawing is padded, centred, to 4:3, the shape most site figures have. Wider figures and figures with a WebGL canvas keep their own shape.
+- Figures get the house shape, not only the width: the drawing is padded, centred, to 4:3, the shape most site figures have. Wider figures and figures that draw on a canvas keep their own shape, and `--keep-shape` keeps any figure as drawn.
 - `--as NAME.html` gives a figure its name on the site (`layouts.html` → `nero-layouts.html`).
 - The licence header is the one most site figures carry, so one odd file is never copied.
 - `check_page.cjs`: frame sizes at 1920 and 390 px and full-page screenshots, headless.
