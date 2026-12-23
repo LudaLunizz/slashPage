@@ -1,5 +1,7 @@
 # slashPage
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LudaLunizz/slashPage/main/assets/demo-dark.gif"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LudaLunizz/slashPage/main/assets/demo-light.gif"><img src="https://raw.githubusercontent.com/LudaLunizz/slashPage/main/assets/demo-dark.gif" width="860" alt="slashPage drawn as a framing jig: each figure from the rack drops onto the 760 px, 4:3 house plate, the vise closes to pad it to shape or a flag goes up when it keeps its own, and the check block lights its desktop and phone windows"></picture>
+
 A Claude Code skill. Type `/page PROJECT` and it adds that project to the LudaLunizz website, in the style the site uses at that moment. It can add:
 
 - a page for a repo, or for a document (a PDF with a download button);
