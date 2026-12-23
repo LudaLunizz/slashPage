@@ -2,12 +2,11 @@
 
 ## Reporting a vulnerability
 
-Please report it **privately**, not in an issue.
+Please report it **privately**, not in a public issue.
 
-This repository is private for now, and GitHub's private reporting form is not available
-for private repositories on the free plan. If you have access and find a problem, write to
-hello@ludalunizz.com, with "Security" in the subject. Once the repository is public, use the **Security** tab → **Report a
-vulnerability**; only you and the maintainer can see that report.
+Go to the **Security** tab of this repository, choose **Report a vulnerability**, and fill in the form. Only you and the maintainer can see the report.
+
+Can't use the form? Write to hello@ludalunizz.com instead, with "Security" in the subject.
 
 Please include:
 
