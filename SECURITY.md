@@ -23,7 +23,8 @@ Only the latest release (or the latest `main`, while there is no release) gets s
 
 ## What is in scope
 
-- `skill/page/place_figure.py`: reads a figure file and the site's `assets/anatomy/`, and writes one new file there. It never overwrites a file.
+- `skill/page/place_figure.py`: reads a figure file and the site's `assets/anatomy/`, and writes one file there, never outside it. It overwrites a file only when told to (`--replace`).
+- `skill/page/check_page.cjs`: serves the site's built `out/` folder on 127.0.0.1 (a random port, only while it runs) to a headless browser, and writes screenshots into the folder it is given.
 - `skill/page/SKILL.md`: the steps Claude follows. They run `gh`, `git`, `python3 build.py`, a headless browser for the share picture and, only on the user's word, `wrangler deploy`. A step that makes Claude push, deploy or publish without the user's word is in scope.
 
 ## What is not a vulnerability by itself
